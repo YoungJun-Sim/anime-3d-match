@@ -1,0 +1,4 @@
+interface:
+  display_name: "애니풍 3D 원화 맞추기"
+  short_description: "원화와 3D를 같은 시점에서 비교하고 얼굴·헤어·의상 오차를 좁히는 제작법"
+  default_prompt: "$anime-3d-match를 사용해 원화와 현재 3D 캐릭터를 비교하고, 유지할 특징과 이번에 고칠 한 가지를 정한 뒤 요청 범위 안에서 작업해 줘."
