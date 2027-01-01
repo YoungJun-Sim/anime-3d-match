@@ -6,7 +6,31 @@ A Codex skill for matching 3D characters to concept art. Compare a reference, a 
 
 정면은 닮았는데 옆얼굴이 어색할 때, 어디부터 고쳐야 할까요? 이 스킬은 원화와 모델을 같은 시점에 놓고 카메라, 형상, 가림, 음영을 차례로 살핍니다. 예를 들어 눈이 졸려 보이면 윗속눈썹 아래의 그림자만 꺼 봅니다. 시선이 돌아온다면 눈 크기를 유지한 채 그림자 면부터 조정합니다.
 
-[제작 지침](skills/anime-3d-match/SKILL.md) · [증상별 교정 사례 7가지](skills/anime-3d-match/references/examples.md) · [작업 기록 양식](skills/anime-3d-match/assets/handoff.md) · [결과물 예시](#결과물-예시) · [MIT License](LICENSE)
+[결과물 예시](#결과물-예시) · [원화 모음집](examples/concepts/README.md) · [설치](#설치) · [제작 지침](skills/anime-3d-match/SKILL.md) · [교정 사례 7가지](skills/anime-3d-match/references/examples.md) · [작업 기록 양식](skills/anime-3d-match/assets/handoff.md) · [MIT License](LICENSE)
+
+## 결과물 예시
+
+[원화 모음집 12장](examples/concepts/README.md)에서 초기 후보부터 최종 설정화까지 볼 수 있습니다. 아래 세 장은 같은 캐릭터를 Blender로 만들며 남긴 비교 기록입니다.
+
+### 얼굴과 머리카락
+
+왼쪽부터 원화, 앞머리와 옆머리를 시험한 모델, 머리 전체에 적용한 v14입니다. 위쪽 정면에서 눈매와 미소를 먼저 보고, 아래 반측면에서 귀 위 머릿결이 리본 쪽으로 이어지는지 비교해 보세요.
+
+![정면과 반측면에서 비교한 리본 캐릭터의 원화, 부분 시험본, 머리 v14](examples/01-face-and-hair.png)
+
+### 포니테일의 뿌리와 끝
+
+왼쪽은 부분 시험본, 오른쪽은 v14입니다. 위쪽은 리본 아래로 모이는 뿌리, 아래쪽은 굵기와 길이가 다른 다발이 갈라지는 부분입니다.
+
+![포니테일의 묶인 부분과 끝을 같은 카메라로 확대한 수정 전후 비교](examples/02-ponytail.png)
+
+### 전신과 의상 B
+
+네 방향 모두 왼쪽이 원화, 오른쪽이 전신 v3입니다. 붉은 소매 띠와 재킷 밑단의 높이를 비교해 보세요. 정면에서 몸 옆으로 머리카락이 보이도록 조정하면서 후면의 포니테일은 원화보다 화면 왼쪽으로 치우쳤습니다.
+
+![검정 재킷과 조거 팬츠를 입은 캐릭터의 정면, 반측면, 측면, 후면 원화와 3D 렌더](examples/03-outfit-b.png)
+
+[원화 모음집 보기](examples/concepts/README.md) · [설치로 이동](#설치) · [검수 기록 예시](#검수-기록-예시)
 
 ## 설치
 
@@ -23,7 +47,7 @@ $skill-installer https://github.com/YoungJun-Sim/anime-3d-match/tree/main/skills
 | Windows | `%USERPROFILE%\.codex\skills\anime-3d-match\SKILL.md` |
 | macOS · Linux | `~/.codex/skills/anime-3d-match/SKILL.md` |
 
-설치 후 Codex를 다시 시작하고 새 대화에서 `$anime-3d-match`를 호출하세요. 이 저장소에는 텍스트 지침과 양식만 들어 있습니다. 실제 조형과 렌더링에는 본인의 원화나 기준 모델, Blender 등 작업 도구가 필요합니다.
+설치 후 Codex를 다시 시작하고 새 대화에서 `$anime-3d-match`를 호출하세요. 원화와 비교 이미지는 저장소의 `examples` 폴더에 있으며, 스킬 설치 폴더와 분리되어 있습니다. 실제 조형과 렌더링에는 본인의 원화나 기준 모델, Blender 등 작업 도구가 필요합니다.
 
 ## 첫 작업
 
@@ -44,7 +68,7 @@ $anime-3d-match 정면 눈매와 입은 그대로 두고 측면의 이마가 답
 
 원화가 없으면 승인된 화면을 기준으로 삼고, 처음부터 만드는 경우 설명을 바탕으로 첫 시안을 정합니다. 검증한 범위와 아직 확인하지 못한 범위를 구분합니다.
 
-## 결과물 예시
+## 검수 기록 예시
 
 아래는 첫 작업에 대한 가상의 검수 기록입니다. 모델을 수정하기 전에 어떤 부분을 고정하고 어디부터 확인할지 정합니다.
 
